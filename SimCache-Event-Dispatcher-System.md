@@ -8,4 +8,4 @@ Below is a table of events that are currently used by SimCache.
 
 | Event Name | WASM Module Class Name | Description |
 | --- | --- | --- |
-| `SimCache.TrackerLoadedEvent` | n/a (listener not yet implemented) | Fired by InGamePanel upon initialization |
+| `SimCache.TrackerLoadedEvent` | `TrackerLoadedEvent` | Fired by InGamePanel upon initialization |
