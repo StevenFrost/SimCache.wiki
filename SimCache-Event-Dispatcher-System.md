@@ -10,3 +10,4 @@ Below is a table of events that are currently used by SimCache.
 | --- | --- | --- |
 | `SimCache.TrackerLoadedEvent` | `TrackerLoadedEvent` | Fired by InGamePanel upon initialization |
 | `SimCache.CacheFoundEvent` | n/a (not yet implemented) | Listened for by InGamePanel to display success state and automatically close panel |
+| `SimCache.TrackedCacheDataUpdatedEvent` | n/a (not yet implemented) | Listened for by InGamePanel to update cache title and current range to cache |
